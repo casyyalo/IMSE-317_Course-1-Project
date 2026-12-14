@@ -1,0 +1,7 @@
+step,count
+raw rows loaded,4898
+missing values,0
+impossible-value rows removed,0
+exact duplicates removed,937
+extreme rows flagged (kept),186
+clean rows,3961
